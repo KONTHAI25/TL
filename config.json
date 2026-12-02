@@ -1,0 +1,37 @@
+{
+  "agent": {
+    "orchestrator": {
+      "model": "opencode/mimo-v2.5-free",
+      "options": {},
+      "permission": {}
+    },
+    "oracle": {
+      "model": "opencode/deepseek-v4-flash-free",
+      "variant": "high",
+      "options": {},
+      "permission": {}
+    },
+    "librarian": {
+      "model": "opencode/mimo-v2.5-free",
+      "options": {},
+      "permission": {}
+    },
+    "explorer": {
+      "model": "opencode/mimo-v2.5-free",
+      "options": {},
+      "permission": {}
+    },
+    "designer": {
+      "model": "opencode/mimo-v2.5-free",
+      "variant": "medium",
+      "options": {},
+      "permission": {}
+    },
+    "fixer": {
+      "model": "opencode/mimo-v2.5-free",
+      "options": {},
+      "permission": {}
+    }
+  },
+  "$schema": "https://opencode.ai/config.json"
+}
